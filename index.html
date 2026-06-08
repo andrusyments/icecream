@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friend Scoop</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="welcomeScreen" class="screen">
+
+    <h1 class="logo">🍦 FRIEND SCOOP</h1>
+
+    <p class="subtitle">
+        The Ice Cream Shop For Friends
+    </p>
+
+    <div class="choice-buttons">
+
+        <button onclick="dateMode()" class="danger">
+            ❤️ Going On A Date
+        </button>
+
+        <button onclick="friendsMode()" class="success">
+            😎 Hanging With Friends
+        </button>
+
+    </div>
+
+</div>
+
+
+<div id="dateScreen" class="screen hidden">
+
+    <h1>💔 Sorry Lovebirds</h1>
+
+    <p>
+        This place is exclusively for friends.
+    </p>
+
+    <button onclick="goHome()">
+        Go Back
+    </button>
+
+</div>
+
+
+<div id="shopScreen" class="hidden">
+
+<header>
+
+<h1>🍦 Friend Scoop</h1>
+
+<div class="cart-badge">
+🛒 <span id="cartCount">0</span>
+</div>
+
+</header>
+
+
+<section class="products">
+
+<div class="card">
+<h2>Chocolate Blast</h2>
+<p>₹120</p>
+<button onclick="addToCart('Chocolate Blast',120)">
+Add
+</button>
+</div>
+
+<div class="card">
+<h2>Vanilla Dream</h2>
+<p>₹100</p>
+<button onclick="addToCart('Vanilla Dream',100)">
+Add
+</button>
+</div>
+
+<div class="card">
+<h2>Strawberry Storm</h2>
+<p>₹140</p>
+<button onclick="addToCart('Strawberry Storm',140)">
+Add
+</button>
+</div>
+
+<div class="card">
+<h2>Oreo Thunder</h2>
+<p>₹160</p>
+<button onclick="addToCart('Oreo Thunder',160)">
+Add
+</button>
+</div>
+
+</section>
+
+<section class="cart">
+
+<h2>Your Cart</h2>
+
+<ul id="cartItems"></ul>
+
+<h3 id="total">
+Total: ₹0
+</h3>
+
+<form id="checkoutForm">
+
+<input
+type="text"
+id="customerName"
+placeholder="Your Name"
+required
+>
+
+<input
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required
+>
+
+<button type="submit">
+Place Order
+</button>
+
+</form>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
