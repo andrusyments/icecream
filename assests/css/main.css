@@ -1,0 +1,127 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+min-height:100vh;
+}
+
+.screen{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hidden{
+display:none;
+}
+
+.logo{
+font-size:4rem;
+color:#00e5ff;
+text-shadow:0 0 20px #00e5ff;
+}
+
+.subtitle{
+margin-top:10px;
+color:#bbb;
+}
+
+.choice-buttons{
+margin-top:30px;
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+button{
+padding:14px 25px;
+border:none;
+cursor:pointer;
+border-radius:10px;
+font-size:16px;
+}
+
+.success{
+background:#00ff99;
+color:black;
+box-shadow:0 0 20px #00ff99;
+}
+
+.danger{
+background:#ff0055;
+color:white;
+box-shadow:0 0 20px #ff0055;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#111;
+}
+
+.cart-badge{
+font-size:22px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-radius:20px;
+border:1px solid #00e5ff;
+box-shadow:0 0 20px rgba(0,229,255,.3);
+}
+
+.card button{
+margin-top:15px;
+width:100%;
+background:#00e5ff;
+color:black;
+font-weight:bold;
+}
+
+.cart{
+padding:30px;
+}
+
+.cart ul{
+margin-top:15px;
+margin-bottom:20px;
+}
+
+.cart li{
+margin-bottom:10px;
+}
+
+input{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+background:#111;
+border:1px solid #00e5ff;
+color:white;
+border-radius:10px;
+}
+
+form button{
+width:100%;
+background:#00ff99;
+font-weight:bold;
+}
